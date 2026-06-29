@@ -1,0 +1,45 @@
+# Secrets — NEVER commit. Card keys, SAM material, mobile-money credentials, PANs.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+**/keys/
+
+# Dependencies
+node_modules/
+vendor/
+.pnp.*
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+build/
+out/
+target/
+*.tsbuildinfo
+
+# Tooling caches
+.cache/
+coverage/
+.nyc_output/
+.gradle/
+.dart_tool/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs / local data
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+local-data/
